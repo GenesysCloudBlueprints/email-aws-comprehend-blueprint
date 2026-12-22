@@ -23,7 +23,7 @@
     "aws-sdk": "^2.920.0",
     "json-schema-to-ts": "^1.5.0",
     "serverless": "^2.23.0",
-    "serverless-offline": "^7.0.0",
+    "serverless-offline": "^14.8.5",
     "serverless-webpack": "^5.3.5",
     "ts-loader": "^8.0.15",
     "ts-node": "^9.1.1",
